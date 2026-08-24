@@ -1,43 +1,20 @@
-[backdrop]
-enabled = true
-
 [bar.default]
-background_opacity = 0.3899999912828207
-capsule = true
-center = [ "weather", "clock", "media" ]
-end = [ "tray", "notifications", "network", "battery", "control-center" ]
+center = [ "media", "audio_visualizer" ]
+end = [ "tray", "notifications", "network", "battery", "session" ]
 font_family = "JetBrainsMono NF"
-margin_ends = 0
-padding = 6
-radius_top_left = 0
-radius_top_right = 0
-start = [ "launcher", "workspaces", "active_window" ]
+margin_edge = 5
+margin_ends = 400
+start = [ "clock", "workspaces" ]
+thickness = 30
+widget_spacing = 12
 
 [dock]
-background_opacity = 0.37999999150633812
 enabled = true
 launcher_position = "end"
-pinned = [ "brave-origin", "librewolf", "org.telegram.desktop", "foot", "kitty", "pcmanfm" ]
+pinned = [ "brave-origin", "org.telegram.desktop", "pcmanfm", "foot" ]
+position = "right"
 reserve_space = false
 smart_auto_hide = true
-
-[idle]
-behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
-
-    [idle.behavior.lock]
-    action = "lock"
-    enabled = false
-    timeout = 300.0
-
-    [idle.behavior.lock-and-suspend]
-    action = "lock_and_suspend"
-    enabled = false
-    timeout = 450.0
-
-    [idle.behavior.screen-off]
-    action = "screen_off"
-    enabled = false
-    timeout = 330.0
 
 [location]
 address = "Jizzakh, Uzbekistan"
@@ -79,40 +56,38 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
         show_unlock_hint = true
         show_weather = true
 
-[notification]
-background_opacity = 0.4999999888241291
-
-[osd]
-background_opacity = 0.57999998703598976
+[nightlight]
+enabled = true
 
 [shell]
 font_family = "JetBrainsMono NF"
+polkit_agent = true
 
     [shell.panel]
-    open_near_click_control_center = true
-    transparency_mode = "glass"
+    launcher_placement = "attached"
+    polkit_placement = "attached"
 
 [theme]
 builtin = "Catppuccin"
 community_palette = "Catppuccin Mocha Blue"
-mode = "dark"
 source = "community"
-wallpaper_scheme = "m3-content"
 
     [theme.templates]
     builtin_ids = [ "niri" ]
 
 [wallpaper.default]
-path = "/home/user/Pictures/Wallpapers/snow-night-moon.png"
+path = "/home/user/Pictures/Wallpapers/wall.png"
 
 [wallpaper.last]
-path = "/home/user/Pictures/Wallpapers/snow-night-moon.png"
+path = "/home/user/Pictures/Wallpapers/wall.png"
 
 [wallpaper.monitors.eDP-1]
-path = "/home/user/Pictures/Wallpapers/snow-night-moon.png"
+path = "/home/user/Pictures/Wallpapers/wall.png"
 
 [widget.launcher]
 glyph = "niri"
 
 [widget.workspaces]
-style = "minimal"
+color = "primary"
+icon_color = "primary"
+show_labels = false
